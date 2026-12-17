@@ -1,0 +1,6 @@
+@PracticaAutos_HostAddress = http://localhost:5067
+
+GET {{PracticaAutos_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
